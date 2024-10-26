@@ -21,11 +21,11 @@ Caching is an essential technique in modern application development, helping to:
 ## Getting Started
 
 To get started with SnapCache, check out the following sections:
-- [Installation](#installation): Learn how to install SnapCache in your project.
-- [Usage](#usage): Explore examples of basic and advanced usage of SnapCache.
-- [API Reference](#api-reference): Get detailed information about available methods and options.
-- [Performance Tips](#performance-tips): Discover best practices for optimizing your cache.
-- [Common Use Cases](#common-use-cases): Find out how SnapCache can be utilized in different scenarios.
+- [Installation](installation): Learn how to install SnapCache in your project.
+- [Usage](usage-guide): Explore examples of basic and advanced usage of SnapCache.
+- [API Reference](api-reference): Get detailed information about available methods and options.
+- [Contributing](contributing): Discover best practices for optimizing your cache.
+- [FAQ](faq): Find out how SnapCache can be utilized in different scenarios.
 
 ## Community Support
 
